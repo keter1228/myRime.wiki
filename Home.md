@@ -11,7 +11,7 @@
 
 "symbols.yaml"用来对应键盘上对应的符号。
 
-在用户文件夹创建 要定制的文件名.custom.yaml如default.custom.yaml
+在用户文件夹创建 要定制的文件主体名.custom.yaml如default.custom.yaml
 在此文件中的设定将取代源文件的设定
 
 ```yaml
@@ -41,3 +41,4 @@ menu:
 patch:
   "menu/page_size": 9
 ```
+
