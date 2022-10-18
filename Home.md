@@ -1,4 +1,4 @@
-安装完成后，将程序文件夹中data/symbols.yaml文件，复制到用户文件夹目录下
+安装完成后，将程序文件夹中`data/symbols.yaml`文件，复制到用户文件夹目录下，重命名为`mysymbols.yaml`。
 
 # 文件说明
 "default.yaml"用来调试全局方案，切换其他输入方案后，定制内容依旧有效。
@@ -38,4 +38,21 @@ menu:
 ```yaml
 patch:
   "menu/page_size": 9
+```
+
+# default.custom.yaml
+```yaml
+patch:
+  ""
+```
+
+# luna_pinyin.custom.yaml
+```yaml
+patch:
+  ""
+```
+# mysymbols.yaml
+```yaml
+patch:
+  ""
 ```
