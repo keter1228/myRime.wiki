@@ -6,7 +6,7 @@ patch:
   #  - { when: has_menu, accept: bracketright, send: Page_Down }
   "switches/@0/reset": 1  #表示将 switcher 列表中的第一个元素（即 ascii_mode 开关）的初始值重设为状态1（即“英文”）。
   #表情'/'输入
-  punctuator/import_preset: mysymbols #表情
+  punctuator/import_preset: mysymbols #符号来源
   recognizer/patterns/punct: "^\\\\([a-z]+|[0-9])$" #输入‘/’
   # "^/([a-z]+|[0-9])$"
   # end
