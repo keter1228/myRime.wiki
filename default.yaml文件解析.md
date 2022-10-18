@@ -1,0 +1,1 @@
+menu\page_size: 候选词数，1～9个
