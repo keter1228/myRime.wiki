@@ -1,3 +1,4 @@
+```yaml
 patch:
 
   switches:
@@ -179,3 +180,5 @@ patch:
     enable_completion: false     # 是否启用英文输入联想补全
     enable_sentence: false
     initial_quality: -3
+
+```
