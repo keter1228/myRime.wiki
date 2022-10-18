@@ -46,4 +46,6 @@ patch:
 
 ## [luna_pinyin.custom.yaml](https://github.com/keter1228/myRime/wiki/luna_pinyin.custom.yaml)
 
+## [double_pinyin_flypy.custom.yaml](https://github.com/keter1228/myRime/wiki/double_pinyin_flypy.custom.yaml)
+
 ## [mysymbols.yaml](https://github.com/keter1228/myRime/wiki/mysymbols.yaml)
