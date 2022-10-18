@@ -47,10 +47,7 @@ patch:
 ```
 
 # luna_pinyin.custom.yaml
-```yaml
-patch:
-  ""
-```
+
 # mysymbols.yaml
 ```yaml
 patch:
