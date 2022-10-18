@@ -40,16 +40,10 @@ patch:
   "menu/page_size": 9
 ```
 
-# default.custom.yaml
-```yaml
-patch:
-  ""
-```
+# 配置
 
-# [luna_pinyin.custom.yaml](https://github.com/keter1228/myRime/wiki/luna_pinyin.custom.yaml)
+## default.custom.yaml
 
-# mysymbols.yaml
-```yaml
-patch:
-  ""
-```
+## [luna_pinyin.custom.yaml](https://github.com/keter1228/myRime/wiki/luna_pinyin.custom.yaml)
+
+## mysymbols.yaml
