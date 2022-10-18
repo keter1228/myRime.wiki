@@ -1,3 +1,4 @@
+```yaml
 customization:
   distribution_code_name: Weasel
   distribution_version: 0.14.3
@@ -13,3 +14,4 @@ patch:
   "switcher/hotkeys":
     - "Control+grave"
     - "Control+F3"
+```
