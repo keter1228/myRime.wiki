@@ -42,7 +42,7 @@ patch:
 
 # 配置
 
-## default.custom.yaml
+## [default.custom.yaml](https://github.com/keter1228/myRime/wiki/default.custom.yaml)
 
 ## [luna_pinyin.custom.yaml](https://github.com/keter1228/myRime/wiki/luna_pinyin.custom.yaml)
 
