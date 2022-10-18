@@ -7,7 +7,7 @@
 
 "weasel.yaml"用来修改Rime的常规设置，定制外观。
 
-"symbols.yaml"用来对应键盘上对应的符号。
+"symbols.yaml"用来对应键盘上对应的符号，一般情况下标点符号都是从"default.yaml"导入，而"default.yaml"的符号又来自"symbols.yaml"。
 
 在用户文件夹创建 要定制的文件主体名.custom.yaml如default.custom.yaml
 在此文件中的设定将取代源文件的设定
