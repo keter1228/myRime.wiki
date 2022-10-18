@@ -10,7 +10,7 @@ patch:
   punctuator/import_preset: symbols
   recognizer/patterns/punct: '^/([0-9]0?|[A-Za-z]+)$'
 
-punctuator:
+punctuator:# pair:成对符号，通过光标位置能自动判断符号；commit:输入之后直接上屏
   full_shape:
     ' ' : { commit: '　' }
     ',' : { commit: ， }
