@@ -42,6 +42,14 @@ patch:
 
 # 配置
 
+## 设置同步文件夹
+
+```yaml
+#User/installation.yaml
+添加：
+sync_dir: 'D:\App\Rime\RimeSync'
+```
+
 ## [default.custom.yaml](https://github.com/keter1228/myRime/wiki/default.custom.yaml)
 
 ## [luna_pinyin.custom.yaml](https://github.com/keter1228/myRime/wiki/luna_pinyin.custom.yaml)
