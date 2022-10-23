@@ -49,7 +49,7 @@ patch:
 添加：
 sync_dir: 'D:\App\Rime\RimeSync'
 ```
-## 自定义用户词典
+## 自定义用户词库
 
 
 ## [default.custom.yaml](https://github.com/keter1228/myRime/wiki/default.custom.yaml)
