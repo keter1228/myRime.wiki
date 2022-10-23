@@ -84,7 +84,11 @@ import_tables:
   - luna_pinyin.sogou
 ```
 3. 词库载入
-打开 `luna_pinyin_simp.custom.yaml`，载入中英文词库，还可以修改英文候选词位置、Emoji 显示注释等。
+打开 `luna_pinyin_simp.custom.yaml`，载入中英文词库，还可以修改英文候选词位置、Emoji 显示注释等。如果是双拼在找到对应`*.custom.yaml`文件
+```yaml
+patch: 
+    "translator/dictionary": luna_pinyin.extended
+```
 ```yaml
 patch:
   # 启用罕见字過濾
@@ -121,7 +125,25 @@ patch:
 ```
 
 ### 用户自定义词库
+文件命名为`custom_*.txt`
+格式为
+```txt
+中州韻輸入法引擎	rime	3
+Rime Input Method Engine	rime	2
+http://code.google.com/p/rimeime/	rime	1
+星際我爭霸	starcraft
+```
 
+打开 `luna_pinyin_simp.custom.yaml`。如果是双拼在找到对应`*.custom.yaml`文件
+```yaml
+custom_phrase:
+    dictionary: ""
+    user_dict: custom_phrase
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+    initial_quality: 1
+```
 
 ## [default.custom.yaml](https://github.com/keter1228/myRime/wiki/default.custom.yaml)
 
