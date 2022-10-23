@@ -49,7 +49,78 @@ patch:
 添加：
 sync_dir: 'D:\App\Rime\RimeSync'
 ```
-## 自定义用户词库
+## 词库
+
+### 挂载扩充词库
+
+1. 新建普通词库，文件命名格式为 `<词库名>.dict.yaml`。
+
+示例：朙月拼音 AV 女优词库 `luna_pinyin.av.dict.yaml`
+
+```yaml
+# 日本 AV 女优
+
+name: luna_pinyin.av  # 要和文件名一致
+version: "2021.12.21"
+sort: by_weight
+use_preset_vocabulary: false
+...
+                              # 此处空一行
+三上悠亞  san shang you ya  1  # 汉字和编码用 Tab 键间隔，拼音之间用空格键
+```
+
+2. 汇总词库
+打开 `luna_pinyin.extended.dict.yaml`，将词库名添加。
+示例：AV 女优词库 `luna_pinyin.av.dict.yaml` 即输入 `luna_pinyin.av`。
+```yaml
+name: luna_pinyin.av  # 要和文件名一致
+version: "2021.12.21"
+sort: by_weight
+use_preset_vocabulary: false
+import_tables:
+  - luna_pinyin
+  - luna_pinyin.av
+  - luna_pinyin.chat
+  - luna_pinyin.sogou
+```
+3. 词库载入
+打开 `luna_pinyin_simp.custom.yaml`，载入中英文词库，还可以修改英文候选词位置、Emoji 显示注释等。
+```yaml
+patch:
+  # 启用罕见字過濾
+  engine/filters:
+    - simplifier
+    - simplifier@emoji_conversion
+    - uniquifier
+    - charset_filter@gbk # (※3) GBK 过滤
+    - single_char_filter
+
+  emoji_conversion:
+    opencc_config: emoji.json
+    option_name: show_emoji
+    tags: abc
+    #tips: all    # Emoji 显示注释
+
+  # 改写拼写运算，含英文的词汇（luna_pinyin.cn_en.dict.yaml）不影响简拼
+  "speller/algebra/@before 0": xform/^([b-df-hj-np-tv-z])$/$1_/
+
+  # 载入朙月拼音扩充词库
+  "translator/dictionary": luna_pinyin.extended
+
+  # 加载easy_en依赖
+  "schema/dependencies/@1": easy_en
+  # 载入翻译英文的码表翻译器，取名为 english
+  "engine/translators/@4": table_translator@english
+  # english翻译器的设定项
+  english:
+    dictionary: easy_en
+    spelling_hints: 9
+    enable_completion: false # 是否启用英文输入联想补全
+    enable_sentence: false # 混输时不出现带有图案的英文
+    initial_quality: -0.5 # 英文候选词的位置, 数值越大越靠前。
+```
+
+### 用户自定义词库
 
 
 ## [default.custom.yaml](https://github.com/keter1228/myRime/wiki/default.custom.yaml)
